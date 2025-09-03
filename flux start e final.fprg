@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="flux start e final"/>
+        <attribute name="authors" value="fernando.sfelix"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-20 09:22:26 "/>
+        <attribute name="created" value="ZmVybmFuZG8uc2ZlbGl4O1NBTjA3MTc0NjRXMTEtMTsyMDI1LTA4LTE4OyIwOToyOTo1NiAiOzM2MjQ="/>
+        <attribute name="edited" value="ZmVybmFuZG8uc2ZlbGl4O1NBTjA3MTc0NjRXMTEtMTsyMDI1LTA4LTIwOyIwOToyMjoyNiAiOzI7MzcxNg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n1, n2, soma" type="Integer" array="False" size=""/>
+            <output expression="&quot;Digite o primeiro valor:&quot;" newline="True"/>
+            <input variable="n1"/>
+            <output expression="&quot;Digite o segundo valor:&quot;" newline="True"/>
+            <input variable="n2"/>
+            <assign variable="maior" expression="n2"/>
+            <assign variable="menor" expression="n1"/>
+            <if expression="n2&gt;maior">
+                <then>
+                    <assign variable="maior" expression="n2"/>
+                    <output expression="&quot;O maior valor &#232;: &quot; &amp; maior" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;digite um valor maior que: &quot; &amp; menor" newline="True"/>
+                </else>
+            </if>
+            <comment text="receber dois n&#250;meros do usu&#225;rio, o primeiro&#10; ser&#225; o start da contagem o segundo ser&#225; o ponto final da contagem. Garantir que o usu&#225;rio digite o segundo n&#250;mero maior que o primeiro"/>
+        </body>
+    </function>
+</flowgorithm>
